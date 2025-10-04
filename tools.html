@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Writing Tools - Personal Writing Assistant</title>
+  <link rel="stylesheet" href="CSS/style.css">
+  <meta name="description" content="Professional writing tools including word counter, text analyzer, and readability checker">
+</head>
+<body>
+  <header>
+    <h1>Writing Tools</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="tools.html" class="active">Tools</a></li>
+        <li><a href="tips.html">Tips</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="tool-section">
+      <h2>Word Counter & Text Analyzer</h2>
+      <p>Paste your text below to get detailed statistics and analysis of your writing.</p>
+      
+      <textarea id="textInput" placeholder="Type or paste your text here to analyze..."></textarea>
+      
+      <div class="button-group">
+        <button onclick="countWords()">Analyze Text</button>
+        <button onclick="analyzeText()">Advanced Analysis</button>
+        <button onclick="document.getElementById('textInput').value=''; countWords();">Clear</button>
+      </div>
+      
+      <div id="wordCount" class="word-stats">
+        <p>Enter text above to see analysis results</p>
+      </div>
+    </section>
+
+    <section class="tool-section">
+      <h2>Writing Style Checker</h2>
+      <p>Check your writing for common issues and get suggestions for improvement.</p>
+      
+      <div class="style-tips">
+        <h3>Quick Style Tips:</h3>
+        <ul>
+          <li>Use active voice instead of passive voice</li>
+          <li>Keep sentences under 20 words when possible</li>
+          <li>Avoid unnecessary jargon and complex words</li>
+          <li>Use specific nouns and strong verbs</li>
+          <li>Vary your sentence structure</li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="tool-section">
+      <h2>Readability Guidelines</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Score Range</th>
+            <th>Reading Level</th>
+            <th>Target Audience</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>90-100</td>
+            <td>Very Easy</td>
+            <td>5th grade students</td>
+          </tr>
+          <tr>
+            <td>80-89</td>
+            <td>Easy</td>
+            <td>6th grade students</td>
+          </tr>
+          <tr>
+            <td>70-79</td>
+            <td>Fairly Easy</td>
+            <td>7th grade students</td>
+          </tr>
+          <tr>
+            <td>60-69</td>
+            <td>Standard</td>
+            <td>8th-9th grade students</td>
+          </tr>
+          <tr>
+            <td>50-59</td>
+            <td>Fairly Difficult</td>
+            <td>10th-12th grade students</td>
+          </tr>
+          <tr>
+            <td>30-49</td>
+            <td>Difficult</td>
+            <td>College students</td>
+          </tr>
+          <tr>
+            <td>0-29</td>
+            <td>Very Difficult</td>
+            <td>Graduate level</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Personal Writing Assistant. All rights reserved.</p>
+  </footer>
+  
+  <script src="JS/script.js"></script>
+</body>
+</html>
